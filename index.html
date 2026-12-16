@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf0">
-  <meta name="description" content="فول سوداني مقرمش بطعم الجبنة من الرايق، إنتاج شركة الأصدقاء للتعبئة والتوزيع.">
-  <title>الرايق | فول سوداني مقرمش بطعم الجبنة</title>
+  <meta name="description" content="منتجات الرايق من محمصات عادل، إنتاج شركة الأصدقاء للتعبئة والتوزيع: فول سوداني مقرمش بطعم الجبنة ولب سوري محمص ومملح.">
+  <title>الرايق | منتجات محمصات عادل</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -127,6 +127,44 @@
     .hero-copy {
       position: relative;
       z-index: 1;
+    }
+
+    .secondary-product {
+      margin-top: 30px;
+    }
+
+    .secondary-product h2 {
+      max-width: 620px;
+      margin: 0;
+      font-size: clamp(2rem, 4.7vw, 3.75rem);
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.045em;
+    }
+
+    .product-facts {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .product-fact {
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fffaf3;
+    }
+
+    .product-fact strong {
+      display: block;
+      color: var(--red);
+      font-size: 0.9rem;
+    }
+
+    .product-fact span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
     }
 
     .eyebrow {
@@ -587,6 +625,40 @@
       </div>
     </section>
 
+    <article class="hero secondary-product" aria-labelledby="sunflower-title">
+      <div class="hero-copy">
+        <p class="eyebrow">لب مميز للنخبة</p>
+        <h2 id="sunflower-title">لب سوري محمص ومملح</h2>
+        <span class="english-title" lang="en">ROASTED &amp; SALTED SUNFLOWER SEEDS</span>
+        <div class="product-facts">
+          <div class="product-fact">
+            <strong>العلامة التجارية</strong>
+            <span>الرايق (محمصات عادل) — إنتاج شركة الأصدقاء للتعبئة والتوزيع</span>
+          </div>
+          <div class="product-fact">
+            <strong>المكونات</strong>
+            <span>بذور عباد الشمس (لب سوري) محمصة، ملح طعام.</span>
+          </div>
+          <div class="product-fact">
+            <strong>الصلاحية والتخزين</strong>
+            <span>صالح لمدة عام من تاريخ الإنتاج. يُحفظ في مكان بارد وجاف بعيداً عن الرطوبة وأشعة الشمس.</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-frame">
+        <img
+          class="product-image"
+          src="sunflower-seeds.jpg"
+          alt="عبوة الرايق لب سوري محمص ومملح، لب مميز للنخبة"
+          width="768"
+          height="768"
+          loading="lazy"
+          onerror="this.hidden = true; this.nextElementSibling.hidden = false;"
+        >
+        <div class="image-fallback" hidden>تعذر تحميل صورة المنتج. تأكد من وجود ملف <bdi>sunflower-seeds.jpg</bdi> بجوار هذه الصفحة.</div>
+      </div>
+    </article>
+
     <section class="section" aria-labelledby="contact-title">
       <div class="section-heading">
         <h2 id="contact-title">تواصل معنا واطلب الآن</h2>
@@ -594,7 +666,7 @@
       </div>
       <div class="actions">
         <a class="action-link call-one" href="tel:01228227377"><span aria-hidden="true">☎</span> اتصال مباشر: 01228227377</a>
-        <a class="action-link call-two" href="tel:01011204362"><span aria-hidden="true">☎</span> اتصال مباشر: 01011204362</a>
+        <a class="action-link call-two" href="tel:01500201163"><span aria-hidden="true">☎</span> اتصال مباشر: 01500201163</a>
         <a class="action-link whatsapp" href="https://wa.me/201228227377?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D9%82%20%D9%88%D8%B7%D9%84%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span> تواصل عبر واتساب</a>
       </div>
     </section>
